@@ -25,7 +25,7 @@ Trabajo con agentes como equipo: **Claude Code** orquesta, Codex y Antigravity p
 <td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/close-the-books-team15"><img src="https://raw.githubusercontent.com/alexaguirrebuild/close-the-books-team15/main/.github/assets/banner.png" alt="Close the Books"></a>
 <br/><b><a href="https://github.com/alexaguirrebuild/close-the-books-team15">Close the Books</a></b> · Claude Code Hackathon, La Nave
-<br/><sub>Conciliación bancaria explicable: cada movimiento con su factura, la regla que lo decidió y su evidencia. 82,33 en holdout.</sub>
+<br/><sub>Conciliación bancaria explicable: cada movimiento con su factura, la regla que lo decidió y su evidencia. Nota final: 93 sobre 100.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/fitos-system"><img src="https://raw.githubusercontent.com/alexaguirrebuild/fitos-system/main/.github/assets/banner.png" alt="FITOS System"></a>
