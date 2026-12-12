@@ -16,37 +16,42 @@ Trabajo con agentes como equipo: **Claude Code** orquesta, Codex y Antigravity p
 <br/><sub>Software agéntico que democratiza la ciberseguridad: un departamento de agentes de IA para cualquier pyme, con voz. <a href="https://argos-cyberguard.vercel.app">Demo en vivo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/alexaguirrebuild/modelo-3e-mapfre"><img src="https://raw.githubusercontent.com/alexaguirrebuild/modelo-3e-mapfre/main/docs/assets/banner.png" alt="Modelo 3E"></a>
+<br/><b><a href="https://github.com/alexaguirrebuild/modelo-3e-mapfre">Modelo 3E</a></b> · <b>Primer Premio MAPFRE, Reto Discovery MAPFRE × UCM 2026</b>
+<br/><sub>Evaluación del desempeño en la que un 5 se demuestra con datos. El jurado votó desde el móvil y una sola frase del jefe le movió medio punto a Jorge. <a href="https://modelo3e.theovercode.ai/deck/">Deck en vivo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/gimnastia"><img src="https://raw.githubusercontent.com/alexaguirrebuild/gimnastia/main/.github/assets/banner.jpg" alt="GimnastIA"></a>
 <br/><b><a href="https://github.com/alexaguirrebuild/gimnastia">GimnastIA</a></b> · AI BOOST 2026, Comunidad de Madrid
 <br/><sub>La app del gimnasio que retiene al socio nuevo: plan con las máquinas de su sala, coach que le enseña cada máquina en 3D y la cámara que le corrige la técnica. <a href="https://gymmate-tau.vercel.app">Demo en vivo</a> · <a href="https://vimeo.com/1252437080">Vídeo</a></sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/zyntrahack"><img src="https://raw.githubusercontent.com/alexaguirrebuild/zyntrahack/main/.github/assets/banner.png" alt="Zyntra"></a>
 <br/><b><a href="https://github.com/alexaguirrebuild/zyntrahack">Zyntra</a></b> · HSIL Harvard Hackathon 2026, Madrid Hub
 <br/><sub>Inteligencia metabólica predictiva para diabetes tipo 1: tres agentes y ocho modelos de riesgo a 12-72 horas, con consentimiento y cifrado por campo.</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/close-the-books-team15"><img src="https://raw.githubusercontent.com/alexaguirrebuild/close-the-books-team15/main/.github/assets/banner.png" alt="Close the Books"></a>
 <br/><b><a href="https://github.com/alexaguirrebuild/close-the-books-team15">Close the Books</a></b> · Claude Code Hackathon, La Nave
 <br/><sub>Conciliación bancaria explicable: cada movimiento con su factura, la regla que lo decidió y su evidencia. Nota final: 93 sobre 100.</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/fitos-system"><img src="https://raw.githubusercontent.com/alexaguirrebuild/fitos-system/main/.github/assets/banner.png" alt="FITOS System"></a>
 <br/><b><a href="https://github.com/alexaguirrebuild/fitos-system">FITOS System</a></b> · Producto propio en producción
 <br/><sub>Mi sistema de entreno y nutrición, manejado hablando con un agente: servidor MCP con OAuth 2.1, RLS en Postgres y más de 300 tests.</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/alexaguirrebuild/security-agent-skills"><img src="https://raw.githubusercontent.com/alexaguirrebuild/security-agent-skills/main/.github/assets/banner.png" alt="security-agent-skills"></a>
 <br/><b><a href="https://github.com/alexaguirrebuild/security-agent-skills">security-agent-skills</a></b> · Open source
 <br/><sub>Skills de Claude Code para auditar SaaS hechos con IA (Supabase, Next.js, Stripe). Sin petición y respuesta reproducibles, no hay hallazgo.</sub>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <br/>
 <b>Seguridad</b>
 <br/><sub>Auditorías autorizadas de aplicaciones web y agentes, con informe para dirección y reporte técnico. Participo en los programas de ciberseguridad de Anthropic y OpenAI.</sub>
